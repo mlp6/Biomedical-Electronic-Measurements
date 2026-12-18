@@ -9,6 +9,8 @@
 
 - [ ] Update AI policy in syllabus
 
+- [ ] Add a statement about disability accommodation to syllabus
+
 - Lecture attendance suffered at the end of the semester.  Consider having more
 participation-based credit and make in-class activities have higher yield for
 the students (e.g., complete some project tasks in class to get feedback).
