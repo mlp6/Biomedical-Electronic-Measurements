@@ -7,7 +7,7 @@
 
 - [ ] Change late submission policy (tie to attendance)
 
-- [ ] Update AI policy in syllabus
+- [x] Update AI policy in syllabus
 
 - [ ] Add a statement about disability accommodation to syllabus
 

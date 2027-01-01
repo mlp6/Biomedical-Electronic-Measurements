@@ -223,7 +223,11 @@ of the material.
 
 ::: callout-important
 All resources used in your assignment submissions that were developed by another
-person or company must be properly acknowledged.
+person or company must be properly acknowledged.  Permitted uses of AI do not
+need to be acknowledged.
 :::
 
 {{< include _ai-policy.qmd >}}
+
+AI tools will not be available for the midterm exams and final lab practical in
+this course, so do not rely on them to solve circuit analysis problems.
