@@ -11,3 +11,7 @@ _site/
 **/*.quarto_ipynb
 
 .conda/
+
+# KiCad automatic backups and exported project archives
+*-backups/
+/kicad/*/*.zip
