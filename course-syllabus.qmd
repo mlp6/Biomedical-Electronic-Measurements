@@ -198,8 +198,10 @@ feedback at the discretion of Dr. Palmeri.
 
 {{< include _late-policy.qmd >}}
 
-In this course, the in-person lab sessions and the final lab practical cannot be
-submitted late.
+The following cannot be submitted late in this course:
+
+- In-person lab sessions
+- Final lab practical
 
 ## Duke Community Standard
 
