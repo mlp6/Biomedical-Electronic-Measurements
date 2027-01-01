@@ -17,7 +17,7 @@ the students (e.g., complete some project tasks in class to get feedback).
 
 ## Slides
 
-- [ ] Look into implementing `llms.txt` (https://llmstxt.org/) to help AI agents digest the course content
+- [x] Look into implementing `llms.txt` (https://llmstxt.org/) to help AI agents digest the course content
 
 - [ ] Organize slide images by lecture (not monolithic directory)
 
