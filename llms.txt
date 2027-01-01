@@ -1,0 +1,60 @@
+# Biomedical Electronic Measurements
+
+> Duke BME 253L - Fall 2025
+
+Course website for biomedical electronic measurements: circuit analysis, filters, transient response, op-amps, diodes, and electronic design with KiCad and SPICE. Links ending in `.llms.md` are markdown copies of the web pages, with equations in LaTeX. Each lecture's slides and notes share the same content, so there is one markdown copy per lecture. To cite a page, replace `.llms.md` with `.html` in its URL.
+
+## Course Information
+
+- [Course Syllabus](https://mlp6.github.io/Biomedical-Electronic-Measurements/course-syllabus.llms.md): Personnel; Course Times & Locations; Course Objectives; Prerequisites; Textbooks; Learning Management System; Class Schedule; Attendance & Participation; Assignments & Grading; Duke Community Standard; and more
+- [BME Lab Policies](https://mlp6.github.io/Biomedical-Electronic-Measurements/bme-lab-policies.llms.md)
+- [Canvas](https://canvas.duke.edu/courses/61472)
+- [Ed Discussion](https://edstem.org/us/courses/81250/)
+- [Gradescope](https://canvas.duke.edu/courses/61472)
+- [Software Installation & Tutorials](https://mlp6.github.io/Biomedical-Electronic-Measurements/software-install-tutorials.llms.md): KiCad; Visual Studio Code (IDE); Technical Report Preparation (Jupyter Notebook); Gradescope
+- [FAQ](https://mlp6.github.io/Biomedical-Electronic-Measurements/faq.llms.md)
+
+## Learning Modules
+
+- [Introduction to Circuits](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/intro-circuits-notes.llms.md): Learning Objectives; Circuit; Sources; Biomedical Circuit Correlates; What is charge?; What is current?; What is voltage?; What is power?; What happens to power?
+- [Ohm's Law, KCL, and KVL](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/ohm-kcl-kvl-notes.llms.md): Learning Objectives; Review from Last Lecture; Power Source/Load Example; Kirchoff’s Current Law (KCL); Kirchoff’s Voltage Law (KVL); Summary of Connection Constraints; Parallel Devices; Resistive Loads; Switches; Ideal Sources; and more
+- [Series and Parallel Resistance](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/r_eq-notes.llms.md): Learning Objectives; Review from Last Lecture; Analyzing Switched Resistive Circuit; Next: Closed Switch; Simplifying Circuits: Series & Parallel Equivalent Resistance; Series Resistance; Voltage Division; Parallel Resistance Circuits; Current Divider; Physiology Analogs; and more
+- [Circuit Analysis Techniques](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/circuit-analysis-notes.llms.md): Learning Objectives; Solve for $v_o$ Using Voltage Division; Solve for $i_1(R_x)$ Using Current Division; Node Voltage Analysis (NVA); NVA Example: Two-Sources; Mesh Current Analysis (MCA); Solve Linear Set of Equations; MCA: Current Sources; MCA: Shared Mesh Current Sources
+- [Source Transformations](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/sources-notes.llms.md): Summary of Analysis Approaches (So Far); Learning Objectives; Superposition; Equivalent Circuits; Thevenin Equivalent Sources; Norton Equivalent Sources; Proof that Thevening & Norton Equivalents Circuits are Equivalent; Source Transformation; Maximum Power Transfer
+- [ECAD using KiCad: Schematic Capture](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/ecad_kicad_schematic-notes.llms.md): Why EDA?; Schematic Capture; Electrical Rules Check (ERC); Resources
+- [ECAD using KiCad: SPICE Modeling](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/ecad_kicad_spice-notes.llms.md): SPICE Modeling; What is SPICE?; Why model circuits?; SPICE vs. Non-SPICE Components; Limiting Scope of SPICE Simulation; Setting Component Simulation Parameters; Setting Analysis Parameters; Run Simulation and Probe Components; Examples; Resources
+- [Reactive Components: Capacitors & Inductors](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/reactive-components-notes.llms.md): Learning Objectives; Relevant Reading; Reactive Components; Ideal Capacitors; Capacitor Voltage-Current Relationship; Capacitor Voltage-Current Temporal Relationship; Capacitor Internals; Power in a Capacitor; Energy in a Capacitor; Parallel Capacitors; and more
+- [Complex Impedance](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/complex-impedance-notes.llms.md): Learning Objectives; Phasors and Complex Numbers; Does a Resistor Have Complex Impedance?; What does this look like on the complex plane?; Complex Impedance of a Capacitor; $Z_c$ in the Time Domain; Example: RC Circuit with a Switch; Complex Impedance of an Inductor; Example: RL Circuit with a Switch; Impedance Summary; and more
+- [Filters](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/filters-notes.llms.md): Overview; Circuit Block Diagram; Transfer Function; Interpretting a Transfer Function; How to Design a Low-Pass Filter (LPF); SPICE Simulation of Filters; Input & Output Impedance; Bandpass Filter (Second-Order, RLC); Bode Plots; Summary for Generating Bode Plots
+- [Transient Analysis](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/transient-analysis-notes.llms.md): Overview; Learning Objectives; Switched RC Circuit; How can we model a closing switch mathematically?; Solving the Switched RC Circuit; Reminder: IV Relationships for Reactive Elements; Back to our Switched RC Circuit; RC General Form Differential Equation; RC General Form Solution; Lets solve for the natural response…; and more
+- [Operational Amplifiers (Op-Amps)](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/opamps-notes.llms.md): Overview; Background; Ideal Op-Amp Model; Voltage Saturation; Buffer / Voltage Follower; Negative Feedback; Buffer Operation; Op-Amp Chip Pinout; Amplifiers; Active Filters
+- [Diodes & Rectifiers](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/diodes-notes.llms.md): Overview; Diode Basics; Types of Diodes; Modeling Diodes as Switches; Rectifiers; How Much Power in Half-Wave Rectified Signal?; Applications of Diodes; Voltage Regulation with Zener Diodes; Transformers; Clipping and Clamping Circuits; and more
+
+## Labs
+
+- [Introduction](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/introduction.llms.md)
+- [Ohm's Law and Power](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/ohms_power.llms.md)
+- [KiCad: Schematic Capture & SPICE Simulation](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/kicad.llms.md): Learning Objectives; Voltage Divider Circuit; Multi-Source Circuit
+- [Capacitors, Inductors, and Oscilloscopes](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/caps_inductors_scopes.llms.md)
+- [Impedance](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/impedance.llms.md)
+- [Filters](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/filters.llms.md)
+- [Transient Response](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/transient_resp.llms.md): Objectives; Background; The RC Low Pass Filter; The RL High Pass Filter; The Series RLC circuit; The LC Circuit
+- [Operational Amplifiers](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/opamps.llms.md): Objectives; Background; Procedure
+- [Diodes and Rectifiers](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/diodes.llms.md)
+- [Lab Practical](https://mlp6.github.io/Biomedical-Electronic-Measurements/labs/lab_practical.llms.md): Instructions; Designing a Temperature Measurement Circuit; Appendix: Available Component Values
+
+## Resources
+
+- [XYZ of Oscilloscopes (PDF)](https://mlp6.github.io/Biomedical-Electronic-Measurements/resources/XYZs_of_Oscopes_Tektronix.pdf)
+- [Sinusoidal Signals](https://mlp6.github.io/Biomedical-Electronic-Measurements/slides/sinusoidal-signals-notes.llms.md): Learning Objectives; Sinusoidal Source Signal; Complex Plane Representation; Euler’s Formula and Complex Exponentials; Power in Sinusoidal Signals; Calculating RMS Value; RMS Value and Power; How does $V_{RMS}$ relate to $V_A$?
+- [Connector Identification Utility](https://connectorbook.com/identification.html?N=&n=lo_prof_w2b_conn&f=tYuE;OA)
+- [Teaching Assistant Expectations](https://mlp6.github.io/Biomedical-Electronic-Measurements/resources/teaching_assistant_expectations.llms.md)
+
+## Problem Sets
+
+- [Problem Set 01](https://mlp6.github.io/Biomedical-Electronic-Measurements/problem_sets/ps1.llms.md): Problem Set Format Guidelines
+- [Problem Set 02](https://mlp6.github.io/Biomedical-Electronic-Measurements/problem_sets/ps2.llms.md): Problem Set Format Guidelines
+- [Problem Set 03](https://mlp6.github.io/Biomedical-Electronic-Measurements/problem_sets/ps3.llms.md): Node Voltage Analysis; Mesh Current Analysis; Superposition; Thevenin & Norton Equivalent Circuits; Maximum Power Transfer; Problem Set Format Guidelines
+- [Problem Set 04](https://mlp6.github.io/Biomedical-Electronic-Measurements/problem_sets/ps4.llms.md): Problem Set Format Guidelines
+- [Problem Set 05](https://mlp6.github.io/Biomedical-Electronic-Measurements/problem_sets/ps5.llms.md): Time-Dependent Signal Sources; Phasors and Complex Numbers; Phasor Circuit Analysis; KiCad/SPICE; Problem Set Format Guidelines
+- [Problem Set 06](https://mlp6.github.io/Biomedical-Electronic-Measurements/problem_sets/ps6.llms.md): 1. Design an Amplifier; 2. Input Impedance; 3. Op-Amp Saturation; 4. DC Offset; 5. Differential Amplifier
