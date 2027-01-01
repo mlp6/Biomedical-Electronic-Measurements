@@ -4,6 +4,8 @@
 
 [Course Website](https://mlp6.github.io/Biomedical-Electronic-Measurements/)
 
+[llms.txt](https://mlp6.github.io/Biomedical-Electronic-Measurements/llms.txt) (index of the course content in markdown, for AI agents)
+
 [Canvas](https://canvas.duke.edu/courses/61472)
 
 [Ed Discussion](https://edstem.org/us/courses/81250/)
