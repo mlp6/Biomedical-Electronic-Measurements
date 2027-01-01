@@ -1,9 +1,14 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "*.ipynb"
+  post-render: scripts/llms-txt.ts
 
 website:
   title: "Biomedical Electronic Measurements"
   description: "Duke BME 253L - Fall 2025"
+  llms-txt: true
   site-url: "https://mlp6.github.io/Biomedical-Electronic-Measurements/"
   
   repo-url: "https://github.com/mlp6/Biomedical-Electronic-Measurements/"
@@ -134,8 +139,10 @@ format:
       - brand
     css: styles.css
     toc: true
+    linkcolor: "#5D737E"
+  pdf:
+    linkcolor: teal
 
-linkcolor: "#5D737E"
 toc: true
 code-copy: hover
 code-link: true
