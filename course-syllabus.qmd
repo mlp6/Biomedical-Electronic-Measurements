@@ -226,19 +226,4 @@ All resources used in your assignment submissions that were developed by another
 person or company must be properly acknowledged.
 :::
 
-### Can I use AI?
-
-The use of artificial intelligence is a rapidly developing resource / tool in
-engineering.  In software development, there are many levels of AI-assitance
-available.  Such form of assistance include the
-[IntelliCode](https://visualstudio.microsoft.com/services/intellicode/) tools
-and [GitHub CoPilot](https://github.com/features/copilot) (free to students
-through the [GitHub Education](https://github.com/education/students) program).
-These tools can be leveraged to help with coding syntax.  
-
-::: callout-caution
-You are strongly cautioned to not rely on these tools for solving circuit
-analysis problems, as these tools will not be available for your midterm exams
-and final lab practical.  They are best used to help complete code syntax in
-this class.
-:::
+{{< include _ai-policy.qmd >}}
