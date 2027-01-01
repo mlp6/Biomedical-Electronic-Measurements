@@ -5,11 +5,19 @@
 
 - [ ] Setup semester-long calendar
 
+- [ ] Change late submission policy (tie to attendance)
+
+- [ ] Update AI policy in syllabus
+
+- [ ] Add a statement about disability accommodation to syllabus
+
 - Lecture attendance suffered at the end of the semester.  Consider having more
 participation-based credit and make in-class activities have higher yield for
 the students (e.g., complete some project tasks in class to get feedback).
 
 ## Slides
+
+- [ ] Look into implementing `llms.txt` (https://llmstxt.org/) to help AI agents digest the course content
 
 - [ ] Organize slide images by lecture (not monolithic directory)
 
